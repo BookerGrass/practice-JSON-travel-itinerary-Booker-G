@@ -1,0 +1,43 @@
+{
+    "Trip Name": "American Trip",
+    "Traveler":{
+        "name": "John Smith",
+        "contact":{
+            "email": "fakeemail@gmail.com",
+            "phone": "1-111-111-1111"
+        }
+    },
+    "Destinations": [
+        {
+            "location": "Grand Canyon",
+            "arrivalDate": "2025-06-10",
+            "departureDate": "2025-07-10",
+            "activities": [
+                {
+                    "title": "Visit North Rim",
+                    "time": "11:00 AM"
+                },
+                {
+                    "title": "Hike to River",
+                    "time": "1:00 PM"                  
+                }
+            ]
+        },
+        {
+            "location": "Yosemite",
+            "arrivalDate": "2026-01-14",
+            "departureDate": "2026-02-01",
+            "activities": [
+                {
+                    "title": "Visit El Cap",
+                    "time": "9:00 AM"
+                },
+                {
+                    "title": "Hike to the Top",
+                    "time": "2:00 PM"
+                }
+            ]
+        }
+        
+    ]
+}
